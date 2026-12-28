@@ -56,7 +56,7 @@ Het tweede gebeurt alleen als jij erom vraagt: haal je de matchen van je ploeg o
 
 Evaluaties, persoonlijke doelen, testen en spelersfoto's blijven ook op je eigen computer. Ze gaan alleen naar buiten als jij een rapport of kaart exporteert en doorstuurt.
 
-**Trainersboek op je gsm** (sinds 1.1.0) staat op `https://raregoudvis.github.io/bootroom/`. Kies je *Naar gsm…*, dan maakt Trainersboek op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
+**Trainersboek op je gsm** (sinds 1.1.0) staat op `https://raregoudvis.github.io/trainersboek/` (het oude adres, met `bootroom`, blijft ook werken). Kies je *Naar gsm…*, dan maakt Trainersboek op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
 
 **Waarom een aparte repo?** De broncode van de app staat in een privérepo. Een app kan de nieuwste versie alleen zonder aanmelding opvragen als de uitgaven publiek staan, dus staan de installers hier, in een aparte publieke repo zonder broncode.
 
